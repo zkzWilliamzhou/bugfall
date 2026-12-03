@@ -1,5 +1,7 @@
 # bugfall
 
+> **Install note (2026-12-03):** this project is not yet published to npm/PyPI. Install directly from GitHub until the first registry release.
+
 **bugfall - Advanced developer tool.**
 
 ## Description
@@ -15,9 +17,9 @@ bugfall is a professional developer tool providing advanced functionality.
 ## Installation
 
 ```bash
-pip install bugfall
+pip install "git+https://github.com/zkzWilliamzhou/bugfall.git"
 # or
-npm install bugfall
+npm installNone github:zkzWilliamzhou/bugfall
 ```
 
 ## Usage
